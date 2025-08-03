@@ -1,0 +1,898 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Nunito Sans', sans-serif;
+    font-family: 'Work Sans', sans-serif;
+    outline: none;
+}
+
+/* <!-- __________________________________________________header start --> */
+
+header {
+    background: url(../img/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+header nav  .logo img {
+    margin-top: 17px;
+}
+
+header nav  ul li a {
+    margin-top: 15px;
+    margin-right: 32px;
+    color: #191919;
+    font-weight: 500;
+    font-size: 12px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: .3s;
+}
+
+
+
+header nav  ul li a:hover {
+    color: #007d2f;
+}
+
+header .h1  h1 {
+    font-weight: 500;
+    font-size: 36px;
+    color: #1d1d1d;
+    margin-top: 76px;
+    line-height: 45px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header .p  p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 30px;
+    color: #787878;
+}
+
+header .button button {
+    width: 190px;
+    height: 54px;
+    padding: 22px 57px 22px 45px;
+    border: none;
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    background: #007d2f;
+    color: #ffffff;
+    margin-top: 53px;
+    margin-bottom: 281px;
+    line-height: 5px;
+
+}
+
+
+/* _____________________________________________ section start_About Us */
+
+
+.about .h2  h2 {
+    font-weight: 500;
+    font-size: 35px;
+    color: #191919;
+    margin-top: 96px;
+    margin-bottom: 37px;
+}
+
+.about .p2 p {
+    color: #878787;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: 'Nunito Sans', sans-serif;
+    line-height: 21px;
+    margin-bottom: 51px;
+}
+
+.about .imzo  a {}
+
+.about {
+    padding-bottom: 42px;
+}
+
+
+/* <!-- ___________________________________section start___Professional Skills --> */
+
+
+main {
+    background: #f8f9f9;
+}
+
+main .container-fluid .row .box h2 {
+    margin-top: 165px;
+    font-weight: 500;
+    font-size: 30px;
+    color: #171717;
+    margin-left: 130px;
+
+}
+
+main .container-fluid .row .box .p1,
+main .container-fluid .row .box .p2,
+main .container-fluid .row .box .p3 {
+    font-weight: 500;
+    font-size: 12px;
+    color: #111111;
+    margin-bottom: 19px;
+    color: black;
+    margin-left: 128px;
+    text-transform: uppercase;
+    margin-top: 40px;
+}
+
+main .container-fluid .row .col-6 img {
+    width: 100%;
+}
+
+/* ____________________________________ icon start__projects completed*/
+
+.icon {
+    background: #007d2f;
+    padding-top: 71px;
+    padding-bottom: 80px;
+}
+
+.icon h2 {
+    font-weight: 500;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 15px;
+    margin-top: 12px;
+}
+
+.icon p {
+    font-weight: 500;
+    font-size: 12px;
+    color: white;
+    text-transform: uppercase;
+}
+
+/* ___________________________________foto start */
+
+
+.foto .in_foto {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.foto .in_foto img {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.foto .in_foto .hover_foto {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 500px;
+    transition: .5s;
+}
+
+.foto .in_foto .hover_foto img {
+    width: 48px;
+    height: 30px;
+
+}
+
+.foto .in_foto .hover_foto img {
+    cursor: pointer;
+}
+
+.foto .in_foto:hover .hover_foto {
+    bottom: 0;
+}
+
+.foto .more p {
+    font-weight: 500;
+    font-size: 21px;
+    color: #ffffff;
+    padding: 46px 0 40px;
+    text-transform: uppercase;
+}
+
+.foto .row2 {
+    background: #007d2f;
+}
+
+
+/* ______________________________________section start OUR WORK */
+
+
+.work {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.work .hhh h2 {
+    font-size: 44px;
+    line-height: 88px;
+    color: #191919;
+    font-weight: 500;
+}
+
+.work .ppp p {
+    font-size: 22px;
+    line-height: 33px;
+    color: #787878;
+    padding-bottom: 47px;
+}
+
+
+
+/* ____________________________________ icon2 start  */
+
+.icon2 {
+    padding-top: 105px;
+    padding-bottom: 100px;
+    background: #f5f5f5;
+}
+
+.icon2 h2 {
+    font-weight: 500;
+    font-size: 14px;
+    color: #191919;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.icon2 p {
+    color: #797979;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+/* _______________________________________  corusel start*/
+
+.corusel{
+    background: #007d2f;
+}
+.carousel .carousel-item{
+    background: #007d2f;
+}
+.carousel .carousel-item p{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: white;
+    font-size: 20px;
+    padding-top: 195px;
+    margin-bottom: 40px;
+}
+.carousel .carousel-item h5{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: white;
+    font-size: 17px;
+    text-transform: uppercase;
+    padding-bottom: 172px;
+}
+
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-bottom: 0;
+    margin-bottom: 44px;
+}
+
+/* _____________________________________ mountain start */
+
+.mountain{
+    padding-bottom: 70px;
+    padding-top: 70px;
+}
+
+/* _______________________________________need start */
+
+.need{
+    background: #f5f5f5;
+    padding-top: 30px;
+    padding-bottom: 100px;
+}
+.need h2{
+    font-size: 30px;
+    font-weight: 500;
+    color: #1d1d1d;
+   margin-bottom: 32px;
+}
+.need p{
+    font-size: 16px;
+    margin-bottom: 39px;
+    color: #787878;
+    font-family: 'Nunito Sans', sans-serif;
+}
+.need input{
+    outline: none;
+    border: none;
+    width: 100%;
+    height: 50px;
+    margin-bottom: 30px;
+    padding-left: 16px;
+    color: #787878;
+}
+.need input .titl{
+    outline: none;
+    border: none;
+    height: 50px;
+    width: 100%;
+}
+.need textarea{
+    width: 100%;
+    height: 170px;
+    padding-left: 16px;
+    border: none;
+    outline: none;
+    padding-top: 18px;
+}
+.need button{
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 25px 25px;
+    border: none;
+    background: #007d2f;
+    text-transform: uppercase;
+    transition: .5s;
+    margin-top: 30px;
+}
+/* <!-- _________________________________________________footer__start --> */
+
+footer{
+    padding-top: 99px;
+    padding-bottom: 99px;
+    background: #141414;
+}
+footer h2{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    line-height: 72px;
+}
+footer p{
+    font-size: 15px;
+    line-height: 24px;
+    color: #bcbcbc;
+    margin-bottom: 3px;
+}
+footer .center{
+    padding-top: 25px;
+}
+footer span{
+    font-size: 15px;
+    line-height: 24px;
+    color: #bcbcbc;
+}
+footer ul{
+    margin: unset;
+    padding: unset;
+
+}
+footer ul li a{
+    font-size: 15px;
+    line-height: 24px;
+    color: #bcbcbc;
+    font-family: 'Nunito Sans', sans-serif;
+    text-decoration: none;
+}
+footer ul li a:hover{
+    color: #bcbcbc;
+}
+body p{
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 400;
+}
+.fixed{
+    position: fixed;
+    background: turquoise;
+    color: black;
+    font-size: 15px;
+    padding: 43px 10px;
+    border-radius: 50%;
+    border: none;
+    right: 50px;
+    bottom: 40px;
+    font-weight: 500;
+}
+
+
+/* ________________________________-media start */
+/* lg 992 <= 1199 */
+
+@media(max-width: 1199px) {
+    main .container-fluid .row .box h2{
+        margin-top: 100px;
+        font-weight: 500;
+        font-size: 25px;
+        color: #171717;
+        margin-left: 100px;
+    
+    }
+    main .container-fluid .row .box .p1,
+    main .container-fluid .row .box .p2,
+    main .container-fluid .row .box .p3 {
+        font-weight: 500;
+        font-size: 12px;
+        color: #111111;
+        margin-bottom: 19px;
+        color: black;
+        margin-left: 100px;
+        text-transform: uppercase;
+        margin-top: 30px;
+    }
+    main .progres{
+        width: 300px;
+        margin-left:100px ;
+        
+    }
+    .foto .more p{
+       
+    }
+    .imzo img, svg{
+        height: 100px;
+    width: 180px;
+    }
+    .need h2 {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+    
+    .work {
+        padding-top: 90px;
+        padding-bottom: 80px;
+    }
+    
+    .work .hhh h2 {
+        font-size: 35px;
+        line-height: 80px;
+        color: #191919;
+        font-weight: 500;
+    }
+    
+    .work .ppp p {
+        font-size: 20px;
+        line-height: 25px;
+        color: #787878;
+        padding-bottom: 30px;
+    }
+    header .button button {
+        width: 180px;
+        height: 40px;
+        font-size: 11px;
+        margin-top: 10px;
+        margin-bottom: 190px;
+        line-height: 3px;
+    }
+
+
+
+    
+}
+
+/* md 768 <= 991 */
+
+header .h1 h1{
+    font-size: 18px;    
+    
+}
+@media(max-width: 991px) {
+    main .container-fluid .row .box h2{
+        margin-top: 40px;
+        font-weight: 500;
+        font-size: 15px;
+        color: #171717;
+        
+    }
+    header .button button {
+        width: 150px;
+        height: 30px;
+        padding: 17px 57px 22px 45px;
+        font-size: 7px;
+        margin-top: 20px;
+        margin-bottom: 76px;
+        line-height: 5px;
+    }
+.need h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.about .h2 h2{
+    font-size: 28px; 
+}
+.imzo img, svg{
+    height: 80px;
+width: 120px;
+}
+
+main .container-fluid .row .box .p1,
+main .container-fluid .row .box .p2,
+main .container-fluid .row .box .p3{
+    font-size: 11px;
+}
+.work {
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+.work .hhh h2 {
+    font-size: 30px;
+    line-height: 80px;
+    color: #191919;
+    font-weight: 500;
+}
+
+.work .ppp p {
+    font-size: 18px;
+    line-height: 25px;
+    color: #787878;
+    padding-bottom: 30px;
+}
+.foto .more p{
+    font-size: 19px;
+}
+.header .button button{
+    width: 100px;
+    height: 20px;
+}
+footer p{
+    font-size: 12px;
+
+}
+footer ul li a{
+    font-size: 10px;
+
+}   
+footer span{
+    font-size: 12px;
+    line-height: 20px;
+}
+footer h2{
+    font-size: 13px;
+line-height: 25px;
+}
+.icon2 .tel, svg{
+    width: 20px;
+    height: 36px;
+}
+.icon2 img, svg{
+    width: 35px;
+    height: 36px;
+}
+.mountain img, svg {
+    width: 100px;
+    height: 60px; 
+}
+.about img, svg{
+    font-size: 100px;
+}
+.need button {
+    width: 155px;
+    height: 55px;
+    line-height: 2px;
+}
+.need input {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 25px;
+    padding-left: 16px;
+    font-size: 16px;
+}
+.need textarea {
+    font-size: 16px;
+    width: 100%;
+    height: 140px;
+    padding-left: 16px;
+    padding-top: 10px;
+}
+
+footer ul {
+    margin: unset;
+    padding: 25px 0;
+}
+footer h2 {
+    padding: 25px 0 0 0;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+}
+/* sm 576 <= 767 */
+@media(max-width: 767px) {
+    main .container-fluid .row .box h2{
+        margin-top: 20px;
+        font-weight: 500;
+        font-size: 12px;
+        color: #171717;
+    }
+        
+        header .button button {
+            width: 150px;
+            height: 30px;
+            padding: 17px 57px 22px 45px;
+            font-size: 7px;
+            margin-top: 15px;
+            margin-bottom: 35px;
+            line-height: 5px;
+            
+        }
+
+main .container-fluid .row .box .p1,
+main .container-fluid .row .box .p2,
+main .container-fluid .row .box .p3{
+    font-size: 8px;
+}
+.about .h2 h2{
+    font-size: 25px;
+}
+
+
+
+    .work {
+        padding-top: 70px;
+       
+    }
+    
+    .work .hhh h2 {
+        font-size: 25px;
+        line-height: 70px;
+        color: #191919;
+        font-weight: 500;
+    }
+    
+    .work .ppp p {
+        font-size: 15px;
+        line-height: 22px;
+        color: #787878;
+      
+    }
+    
+
+
+.icon h2{
+    font-size: 14px; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.icon p{
+    font-size: 10px;
+    
+}
+.icon{
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+.icon img, svg {
+    width: 30px;
+    height:30px;
+}
+.icon2 img, svg{
+width: 26px;
+height:30px;
+}
+.mountain img, svg{
+    width: 87px;
+    height:45px;
+}
+
+.icon2 .tel, svg{
+    width: 18px;
+    height: 30px;
+}
+.about img, svg{
+    font-size: 150px;
+}
+.foto .more p {
+    font-size: 15px;
+}
+.need p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.need button {
+    width: 150px;
+    height: 50px;
+    line-height: 2px;
+}
+.need input {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 20px;
+    padding-left: 16px;
+    font-size: 13px;
+}
+.need textarea {
+    font-size: 13px;
+    width: 100%;
+    height: 130px;
+    padding-left: 16px;
+    padding-top: 10px;
+}
+
+
+}
+
+/* xs <= 575 */
+@media(max-width: 575px) {
+    main .container-fluid .row .box h2{
+        margin-top: 5px;
+        font-weight: 500;
+        font-size: 12px;
+        color: #171717;
+        
+}
+.about .h2 h2{
+    font-size: 20px; 
+}
+
+main .container-fluid .row .box .p1,
+main .container-fluid .row .box .p2,
+main .container-fluid .row .box .p3{
+    font-size: 9px;
+}
+
+.about .h2 h2 {
+    font-size: 18px;
+}
+.about .p2 p {
+    
+    font-size: 12px;
+   
+    line-height: 20px;
+    margin-bottom: 30px;
+}
+.about img, svg{
+    font-size: 100px;
+}
+.about .p p{
+    font-size: 20px;
+}
+
+
+
+header ul{
+    display: list-item;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: flex-end;
+}
+header ul a{
+    display: block;
+}
+
+
+
+.icon h2{
+    font-size: 12px; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.icon p{
+    font-size: 8px;
+    
+}
+.icon{
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.icon img, svg {
+    width: 20px;
+    height:20px;
+}
+
+
+
+    .foto .more p{
+        font-size: 15px;
+    }
+    .work {
+        padding-top: 40px;
+       
+    }
+    
+    .work .hhh h2 {
+        font-size: 20px;
+        line-height: 60px;
+        color: #191919;
+        font-weight: 500;
+    }
+    
+    .work .ppp p {
+        font-size: 14px;
+        line-height: 20px;
+        color: #787878;
+}
+.icon2 img, svg{
+    width: 17px;
+    height:20px;
+}
+.icon2 .tel, svg{
+    width: 12px;
+    height: 20px;
+}
+.mountain img, svg {
+    width: 90px;
+    height: 50px; 
+    margin-bottom: 30px;
+}
+.imzo img, svg{
+    height: 50px;
+width: 70px;
+}
+.foto .more p {
+    font-size: 10px;
+}
+.need h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.need h2 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.need p {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+.need button {
+    width: 100px;
+    height: 25px;
+    line-height: 2px;
+    padding: 5px 5px;
+    font-size: 8px;
+}
+.need input {
+    width: 100%;
+    height: 30px;
+    margin-bottom: 16px;
+    padding-left: 16px;
+    font-size: 11px;
+}
+.need textarea {
+    font-size: 11px;
+    width: 100%;
+    height: 120px;
+    padding-left: 16px;
+    padding-top: 10px;
+}
+footer h2 {
+    font-size: 10px;
+    line-height: 5px;
+}
+footer p {
+    font-size: 9px;
+}
+footer span {
+    font-size: 10px;
+    line-height: 5px;
+}
+footer ul li a {
+    font-size: 9px;
+    line-height: 10px;
+}
+
+
+
+
+}
+footer .center {
+    padding-top: 25px;
+}
+
